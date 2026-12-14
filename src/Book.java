@@ -57,6 +57,11 @@ public class Book {
         return pages;
     }
 
+
+
+
+
+
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
@@ -69,11 +74,15 @@ public class Book {
 
 
 
-    
+
     @Override
     public int hashCode() {
         return Objects.hash(isbn);
     }
+
+
+
+
 
     @Override
     public String toString() {
