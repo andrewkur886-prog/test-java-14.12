@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Скомпилированные классы и сборка
+*.class
+build/
+target/
+bin/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
